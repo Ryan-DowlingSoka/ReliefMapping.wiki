@@ -1,5 +1,5 @@
 ## Get Relief!
-### [Relaxed Cone Step Map Generator]
+**[Relaxed Cone Step Map Generator]**
 
 Get Relief! Is a new Relaxed Cone Step Map (RCSM) and Height Map Generator for Unreal Engine, implemented directly inside the engine.
 

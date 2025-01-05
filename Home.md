@@ -1,4 +1,4 @@
-[![getrelief_featured](https://user-images.githubusercontent.com/3629598/193113816-fd32e625-baa5-4cf6-be1f-3610d36b22dd.jpg)](https://www.unrealengine.com/marketplace/en-US/product/get-relief-rcsm-generator)
+[![193113816-fd32e625-baa5-4cf6-be1f-3610d36b22dd](https://github.com/user-attachments/assets/b3e0a150-cf67-4508-b150-ff6103ba05e1)](https://www.unrealengine.com/marketplace/en-US/product/get-relief-rcsm-generator)
 
 **Relief Map Generator**
 

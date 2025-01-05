@@ -1,5 +1,5 @@
 ## Interface Overview
-![gallery_0008_Group 4](https://user-images.githubusercontent.com/3629598/193105147-1065bef3-27cd-4c55-898e-e00e45c121d9.jpg)
+![193105147-1065bef3-27cd-4c55-898e-e00e45c121d9](https://github.com/user-attachments/assets/86ac0137-741a-4fa7-ac8f-60247cbc5732)
 | **Control** | **Description** |
 | :----------------- | :--- |
 | *Controls* | Overall input information, see Standard Parameters |
@@ -47,21 +47,21 @@
 1. **In the content browser, go to a texture with at least one channel that is a height or displacement map texture.**
 1. **Right-click on the texture.**
 1. **Relief Map Actions > Generate Relaxed Cone Step Map (RCSM)**
-   1. ![image](https://user-images.githubusercontent.com/3629598/193094888-e037ffdb-3a6e-4482-992e-2da8d55b8f2f.png)
+   1. ![193094888-e037ffdb-3a6e-4482-992e-2da8d55b8f2f](https://github.com/user-attachments/assets/569eb194-5cea-4cea-b689-e38f72574368)
 1. **Change any required settings, such as Height Map Channel, or Resolution.**
-   1. ![image](https://user-images.githubusercontent.com/3629598/193100358-8415692a-324c-4135-b4a2-9ece8cc425c5.png)
+   1. ![193100358-8415692a-324c-4135-b4a2-9ece8cc425c5](https://github.com/user-attachments/assets/6839bf70-c399-40a9-9684-808ae47f80b5)
 1. **Use the interactive widget in the bottom left to change the height map.**
-   1. ![heightmap_adjustments](https://user-images.githubusercontent.com/3629598/193102383-ad126fa6-333e-4d9a-89f5-da6f905ef55d.gif)
+   1. ![193102383-ad126fa6-333e-4d9a-89f5-da6f905ef55d](https://github.com/user-attachments/assets/8f7e69fb-9e9e-4f73-96fd-3a7570e895fd)
 1. **In your base material, before any other texture samples, add the following nodes:**
-   1. ![image](https://user-images.githubusercontent.com/3629598/193102952-cd50c4ec-c7f5-4799-bb64-e4358b81cc69.png)
+   1. ![193102952-cd50c4ec-c7f5-4799-bb64-e4358b81cc69](https://github.com/user-attachments/assets/c40fd6bc-7ad0-4b89-b907-3f7a844dd4e2)
    1. See /ReliefMapping/ReliefMapping/Examples/ExampleMaterials/M_ReliefMapping_Megascans_Example for an example setup.
 1. **The Parallax UVs output must go into any texture samples that should be deformed.**
 1. **The Pixel Depth Offset output should go into the material attributes node as pixel depth offset if you wish to support shadowing and superior depth intersections.**
    1. Remember to turn off Dynamic, Static, and Raytraced shadows on any surfaces that use the Pixel Depth Offset output. Otherwise you will get self-shadowing artifacts.
    1. Contact Shadows are supported.
-   1. ![image](https://user-images.githubusercontent.com/3629598/193103815-e3a426aa-346c-4bc9-8f31-57c23a4995d4.png)
+   1. ![193103815-e3a426aa-346c-4bc9-8f31-57c23a4995d4](https://github.com/user-attachments/assets/53f906dc-5ebb-45c9-9e31-e209d87f0d5e)
 1. **In the material instance hook up the generated RCSM texture noted in the Output Relief Map field.**
-   1. ![image](https://user-images.githubusercontent.com/3629598/193104131-38f93c8a-1b82-49ed-aaee-cf290eb849e6.png)
+   1. ![193104131-38f93c8a-1b82-49ed-aaee-cf290eb849e6](https://github.com/user-attachments/assets/b3ba1f25-cfb0-4c58-b6bb-70067da830a3)
 1. **Set Height Ratio and Steps**
    1. Height Ratios are usually between 0.03 and 0.1
    1. Steps directly correlates to the performance impact.
@@ -70,7 +70,7 @@
 
 ## Material Functions
 
-![gallery_0010_Group 1](https://user-images.githubusercontent.com/3629598/193105167-543bf79f-faa4-4405-889d-9de5c8cd4c26.jpg)
+![193105167-543bf79f-faa4-4405-889d-9de5c8cd4c26](https://github.com/user-attachments/assets/a77982a4-49dc-47fe-af4e-e999d019fb7e)
 
 | **Function** | **Description** |
 | :----------------- | :--- |
